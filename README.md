@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Financial-Reporting-Consolidation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Reporting-Consolidation?style=flat-square&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Financial-Reporting-Consolidation/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Reporting-Consolidation?style=flat-square&logo=github" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -74,60 +74,60 @@ The global financial consolidation software market is valued at approximately **
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise open-source Business Intelligence platform layered over consolidation warehouses to visualize group P&L, entity-by-entity variance, cash-flow waterfalls, and working-capital KPIs.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting multi-company double-entry accounting, automated intercompany transaction rules, multi-currency revaluation, and live spreadsheet financial reports.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Fast, self-hosted open-source BI and SQL/no-code dashboarding tool for sharing live consolidated financial metrics, budget-vs-actuals, and executive board packs.
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Blazing-fast open-source in-process analytical SQL database capable of joining millions of subsidiary journal rows, Parquet extracts, and `.xlsx` trial balances in milliseconds.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Flagship 100% open-source enterprise ERP supporting hierarchical parent-subsidiary company trees, multi-currency General Ledgers, intercompany invoicing/eliminations, period-closing vouchers, and Consolidated Trial Balance / P&L / Balance Sheet reports.
 
-- **[Univer (`dream-num/univer`)](https://github.com/dream-num/univer)** [![GitHub stars](https://img.shields.io/github/stars/dream-num/univer?style=social&color=white)](https://github.com/dream-num/univer/stargazers)  
+- **[Univer (`dream-num/univer`)](https://github.com/dream-num/univer)** [![GitHub_Stars](https://img.shields.io/github/stars/dream-num/univer?style=social&color=white)](https://github.com/dream-num/univer/stargazers)  
   Open-source isomorphic spreadsheet, document, and slide engine enabling web-based Excel-compatible financial modeling and multi-entity consolidation workbooks.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Leading open-source ELT data integration platform extracting General Ledger trial balances and sub-ledgers from heterogeneous subsidiary ERPs (NetSuite, SAP, Xero, QuickBooks, Sage, Postgres) into one warehouse.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Leading open-source universal semantic layer providing centralized group financial KPI definitions, pre-aggregations, entity-level row security, and SQL/REST/GraphQL APIs for BI and Excel clients.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard open-source SQL transformation framework widely used by modern finance engineering teams to codify multi-ERP Chart of Accounts mappings, FX translation tables, minority-interest calculations, and intercompany eliminations in Git.
 
-- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   High-reliability open-source Docker-powered API for converting consolidated HTML/Markdown/Office financial statements into pixel-perfect archival PDF board binders.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid combining Excel-compatible and Python formulas, cell-level revision history, granular RBAC permissions, and dynamic consolidation rollups.
 
-- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations (`great-expectations/great_expectations`)](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Industry-standard open-source data quality framework automating pre-close reconciliation assertions (`Assets == Liabilities + Equity`, zero unmapped accounts, balanced intercompany eliminations).
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Innovative open-source Business Intelligence-as-Code framework building interactive, audit-ready consolidated financial management packs and board reports using Markdown and SQL over DuckDB/PostgreSQL.
 
-- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Double-entry plain-text accounting system with multi-currency support, strict balance assertions, and Python scripting for reproducible financial reporting.
 
-- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Lightweight open-source Python data load tool for building custom, schema-aware ELT pipelines from accounting APIs and ERP exports into consolidation warehouses.
 
-- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Fast, reliable plain-text double-entry accounting tool for generating multi-currency balance sheets, income statements, and cash-flow reports.
 
-- **[xlwings (`xlwings/xlwings`)](https://github.com/xlwings/xlwings)** [![GitHub stars](https://img.shields.io/github/stars/xlwings/xlwings?style=social&color=white)](https://github.com/xlwings/xlwings/stargazers)  
+- **[xlwings (`xlwings/xlwings`)](https://github.com/xlwings/xlwings)** [![GitHub_Stars](https://img.shields.io/github/stars/xlwings/xlwings?style=social&color=white)](https://github.com/xlwings/xlwings/stargazers)  
   Open-source Python-Excel automation library allowing finance teams to run Pandas/DuckDB consolidation scripts and FX translations directly from Excel workbooks.
 
-- **[Arelle (`Arelle/Arelle`)](https://github.com/Arelle/Arelle)** [![GitHub stars](https://img.shields.io/github/stars/Arelle/Arelle?style=social&color=white)](https://github.com/Arelle/Arelle/stargazers)  
+- **[Arelle (`Arelle/Arelle`)](https://github.com/Arelle/Arelle)** [![GitHub_Stars](https://img.shields.io/github/stars/Arelle/Arelle?style=social&color=white)](https://github.com/Arelle/Arelle/stargazers)  
   Open-source XBRL & iXBRL validation and rendering engine used for statutory SEC, ESEF, and IFRS digital financial filings.
 
 ## 🤝 How to Contribute
