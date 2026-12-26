@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%" role="img" aria-label="Awesome Financial Reporting and Consolidation Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="340" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background) -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;130;90" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="250" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="250;210;250" dur="14s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Consolidation Flow Graphic (Right Side, Low Opacity) -->
+  <g opacity="0.28" stroke-linecap="round">
+    <path d="M 860 90 C 930 90, 950 170, 1020 170" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 860 170 L 1020 170" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 860 250 C 930 250, 950 170, 1020 170" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="860" cy="90" r="6" fill="#38bdf8"/>
+    <circle cx="860" cy="170" r="6" fill="#818cf8"/>
+    <circle cx="860" cy="250" r="6" fill="#34d399"/>
+    <circle cx="1020" cy="170" r="10" fill="#f8fafc"/>
+    <circle cx="1020" cy="170" r="18" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6">
+      <animate attributeName="r" values="14;24;14" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Layer: Title, Subtitle & Pills (Always on top, never obscured) -->
+  <g>
+    <!-- Top Accent Bar -->
+    <rect x="64" y="54" width="72" height="4" rx="2" fill="url(#accent-grad)"/>
+
+    <!-- Title -->
+    <text x="64" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Financial Reporting &amp; Consolidation
+    </text>
+
+    <!-- Subtitle -->
+    <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Ecosystem for Multi-Entity Finance, FX &amp; Close
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 192)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="188" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="94" y="21" text-anchor="middle" fill="#e0f2fe">Multi-Entity Consolidation</text>
+
+      <rect x="202" y="0" width="170" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="287" y="21" text-anchor="middle" fill="#e0e7ff">FX Translation (IAS 21)</text>
+
+      <rect x="386" y="0" width="186" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="479" y="21" text-anchor="middle" fill="#d1fae5">Intercompany Eliminations</text>
+
+      <rect x="586" y="0" width="150" height="32" rx="16" fill="#1e293b" stroke="#94a3b8" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="661" y="21" text-anchor="middle" fill="#f1f5f9">Board Packs &amp; XBRL</text>
+    </g>
+
+    <!-- Bottom Tagline -->
+    <text x="64" y="282" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">
+      Updated December 2026 • GAAP / IFRS • Month-End Close • Semantic Metric Layers
+    </text>
+  </g>
+</svg>
