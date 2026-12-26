@@ -30,6 +30,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
@@ -40,67 +42,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global financial consolidation software market is valued at approximately **$3.5 billion to $4.8 billion** (growing at ~9%–11.4% CAGR). The sector is **moderately concentrated at the enterprise top tier** (where major ERP/EPM suites and leaders like Oracle, SAP, Workiva, and BlackLine hold ~40%+ share) and **fragmented across the mid-market and SMB segments**, with numerous specialized FP&A and reporting platforms competing for multi-entity finance teams.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Financial Reporting (Sage Intacct & Sage X3)](https://sage.com)**  
-
-  Cloud multi-dimensional financial reporting and continuous global consolidation suite automating multi-currency translations, intercompany eliminations, and GAAP/IFRS board books.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial consolidation solution automating multi-entity ERP/CRM data rollups, version control, variance analysis, and interactive web dashboards while preserving native Excel models.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally.
-
-
-
-- **[Vena Solutions](https://venasolutions.com)**  
-
-  Complete financial reporting, consolidation, and FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, intercompany eliminations, and close workflows.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Market-leading financial close and account reconciliation SaaS automating intercompany transaction matching, balance sheet substantiation, journal entry controls, and audit binder preparation.
-
-
-
-- **[Workiva](https://workiva.com)**  
-
-  Connected statutory reporting, SEC/ESEF XBRL filing, and ESG disclosure platform linking consolidated ERP numbers directly into board packs, 10-K/10-Q filings, and audit trails.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial reporting software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Sage Financial Reporting (Sage Intacct & Sage X3)](https://sage.com)** | Cloud multi-dimensional financial reporting and continuous global consolidation suite automating multi-currency translations, intercompany eliminations, and GAAP/IFRS board books. | ~$10,920–$12,000/yr (base Core Financial Management, 1 user) | No self-serve free tier or open free trial; guided demo & time-limited sales sandbox on request | ~$13B–$15B market cap (~$3.7B annual revenue, LSE: SGE) |
+| **[Workiva](https://workiva.com)** | Connected statutory reporting, SEC/ESEF XBRL filing, and ESG disclosure platform linking consolidated ERP numbers directly into board packs, 10-K/10-Q filings, and audit trails. | ~$30,000–$35,000/yr (smaller implementations, quote-based) | No free tier or free trial; live demo & evaluation via sales only | ~$3.4B market cap (~$1B LTM revenue, NYSE: WK) |
+| **[BlackLine](https://blackline.com)** | Market-leading financial close and account reconciliation SaaS automating intercompany transaction matching, balance sheet substantiation, journal entry controls, and audit binder preparation. | ~$17,500–$35,000/yr (entry-level / limited modules) | No free tier or self-serve free trial; custom sales demo & proof-of-concept | ~$1.4B–$1.5B market cap (~$750M TTM revenue, NASDAQ: BL) |
+| **[Vena Solutions](https://venasolutions.com)** | Complete financial reporting, consolidation, and FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, intercompany eliminations, and close workflows. | ~$450/user/mo (~$75,000/yr+ Year 1 total incl. implementation) | No free tier or free trial; customized sales demo & POC walkthrough | >$100M ARR (~$115M–$150M+ est. revenue; $300M Series C) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial consolidation solution automating multi-entity ERP/CRM data rollups, version control, variance analysis, and interactive web dashboards while preserving native Excel models. | ~$6,000–$24,000/yr (entry-level FP&A Professional) | No self-serve free trial or free tier; scheduled sales demo & custom POC | ~$550M valuation (~$92M est. ARR) |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial reporting software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards. | $10,000–$20,000/yr (direct SMB); $50/mo (accounting firms) | No free tier or free trial; personalized demo via sales | ~$128M valuation (~$4M–$10M+ est. ARR) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally. | $40/dev/mo + $0.10/CCU ($99/mo min, Starter) | Free forever tier: max 2 single-instance deployments, 1 API instance, 2 Cube Store workers, 1,000 queries/day | ~$48M–$50M+ total funding (private) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | $50–$59/mo (1st company file, Pro); $67/mo (Portfolio) | 14-day free trial (full feature access before paid subscription) | ~$13M est. annual revenue (private) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs. | $75/mo (Business, 1 org); $349/mo (Advisor Starter, up to 10 orgs) | 14-day free trial (no credit card required) | ~$10.7M est. ARR (private) |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports. | $23/mo per entity (Standard); $47/mo (Plus); $95/mo (Advanced) | 14-day free trial (no credit card required) + limited Free Basic plan | ~$6M–$15M+ est. ARR (acquired by Xero) |
 
 
 
